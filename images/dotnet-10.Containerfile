@@ -22,9 +22,3 @@ RUN microdnf install -y --nodocs --setopt install_weak_deps=0 \
 RUN curl -sSL https://builds.dotnet.microsoft.com/dotnet/scripts/v1/dotnet-install.sh | bash -s -- --install-dir /usr/lib64/dotnet
 
 USER queil
-
-RUN dotnet tool install -g fsautocomplete && \
-    dotnet tool install -g fantomas && \
-    dotnet tool install -g csharp-ls && \
-    dotnet tool install -g ATech.Ring.DotNet.Cli && \
-    dotnet tool install -g fsy --version 0.27.2 && fsy install-fsx-extensions
