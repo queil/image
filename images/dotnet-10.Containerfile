@@ -19,6 +19,4 @@ RUN microdnf install -y --nodocs --setopt install_weak_deps=0 \
       libicu krb5-libs zlib openssl-libs \
       && microdnf clean all && rm -rf /var/cache/yum
 
-RUN curl -sSL https://builds.dotnet.microsoft.com/dotnet/scripts/v1/dotnet-install.sh | bash -s -- --install-dir /usr/lib64/dotnet
-
 USER queil
